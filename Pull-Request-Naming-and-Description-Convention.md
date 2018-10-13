@@ -1,9 +1,7 @@
 ## PR Naming
----------
 ``` story description ```
 
 ### Example
-
 ```Build HQ for meetings```
 
 ### PR Description Template (Markdown)
